@@ -7,6 +7,6 @@ class OrderProcessor(private val publishMessage: PublishMessage) {
     fun process() {
         println("Processing the order")
         // process order
-        publishMessage("Order processed")
+        publishMessage(message = "Order processed")
     }
 }
